@@ -1,0 +1,16 @@
+[package]
+name = "tdigest-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Mergeable streaming quantile sketches (t-digest) with a CLI"
+license = "MIT"
+
+[lib]
+name = "tdigest_cli"
+path = "src/lib.rs"
+
+[[bin]]
+name = "tdigest"
+path = "src/main.rs"
+
+[dependencies]
